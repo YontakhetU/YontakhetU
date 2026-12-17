@@ -1,6 +1,6 @@
 # Hi, I'm Yontakhet Khaokaew 👋
 
-**Full-stack Developer** with **7+ years** of experience, based in Thailand — I build production web platforms end to end: APIs, databases, admin back-offices, and the customer-facing sites on top of them.
+**Full-stack Developer** based in Thailand — I build production web platforms end to end: APIs, databases, admin back-offices, and the customer-facing sites on top of them.
 
 🌐 **Website:** [ukhet.in.th](https://ukhet.in.th)
 
